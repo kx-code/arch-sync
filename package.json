@@ -1,0 +1,10 @@
+{
+  "name": "arch-sync",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Zero-dependency architecture facts generator, drift checker, and Agent Skill for docs/architecture.md",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  }
+}
